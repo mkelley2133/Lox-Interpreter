@@ -1,0 +1,27 @@
+// Simple test program
+var x = 10;
+print "The value of x is:";
+print x * 2;
+
+// A simple function
+fun greet(name) {
+  return "Hello, " + name + "!";
+}
+
+print greet("Lox");
+
+// A simple class
+class Counter {
+  init() {
+    this.count = 0;
+  }
+  
+  increment() {
+    this.count = this.count + 1;
+    return this.count;
+  }
+}
+
+var counter = Counter();
+print counter.increment();  // Should print 1
+print counter.increment();  // Should print 2

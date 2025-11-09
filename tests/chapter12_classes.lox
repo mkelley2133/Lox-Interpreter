@@ -1,0 +1,32 @@
+// Chapter 12: Classes Tests
+
+// Class declaration and instantiation
+class Breakfast {
+    init(meat, bread) {
+        this.meat = meat;
+        this.bread = bread;
+    }
+    
+    serve(who) {
+        return "Enjoy your " + this.meat + " and " + this.bread + ", " + who + ".";
+    }
+}
+
+var baconAndToast = Breakfast("bacon", "toast");
+print baconAndToast.serve("Alice");  // Should print "Enjoy your bacon and toast, Alice."
+
+// Properties
+var lunch = Breakfast("sandwich", "chips");
+lunch.drink = "soda";
+print "Lunch comes with " + lunch.drink;  // Should print "Lunch comes with soda"
+
+// This binding
+class Person {
+    sayName() {
+        print this.name;
+    }
+}
+
+var person = Person();
+person.name = "Bob";
+person.sayName();  // Should print "Bob"

@@ -1,0 +1,63 @@
+// Chapter 13: Inheritance Tests
+
+// Basic inheritance
+class Doughnut {
+    cook() {
+        print "Fry until golden brown.";
+    }
+}
+
+class BostonCream < Doughnut {
+    cook() {
+        print "Pipe full of custard and coat with chocolate.";
+    }
+}
+
+var myBreakfast = BostonCream();
+myBreakfast.cook();  // Should print the BostonCream cooking method
+
+// Super calls
+class A {
+    method() {
+        print "A method";
+    }
+}
+
+class B < A {
+    method() {
+        print "B method";
+    }
+
+    test() {
+        super.method();
+    }
+}
+
+B().test();  // Should print "A method"
+
+// Inheritance chain
+class Cake {
+    bake() {
+        print "Baking at 350 degrees for 30 minutes.";
+    }
+}
+
+class ChocolateCake < Cake {
+    bake() {
+        print "Adding chocolate...";
+        super.bake();
+    }
+}
+
+class ChocolateFrostedCake < ChocolateCake {
+    bake() {
+        print "Adding frosting...";
+        super.bake();
+    }
+}
+
+ChocolateFrostedCake().bake();
+// Should print:
+// Adding frosting...
+// Adding chocolate...
+// Baking at 350 degrees for 30 minutes.

@@ -1,0 +1,44 @@
+// Chapter 4: Scanning Tests
+
+// Test valid expressions using single-character tokens
+var a = (1 + 2) * 3;  // Parentheses, operators
+print "Hello, World!";  // String literal
+
+// Test number literals
+var num1 = 123;
+var num2 = 123.456;
+
+// Test keywords in valid syntax
+if (true) {
+    print "This is true";
+} else {
+    print "This is false";
+}
+
+// Test identifiers
+var variable_name = "test";
+class ClassName {}
+
+// Test comments (should be ignored by scanner)
+// This is a single-line comment
+
+/* This is a
+   multi-line
+   comment */
+
+// Test operators
+var b = (5 > 3) == true;  // Comparison and equality
+var c = !false;           // Logical NOT
+
+// Test string concatenation
+print "Hello, " + "World!";
+
+// Test block scope
+{
+    var inner = "inner scope";
+    print inner;  // Should print: inner scope
+}
+
+// Test variable in outer scope
+var outer = "outer scope";
+print outer;  // Should print: outer scope

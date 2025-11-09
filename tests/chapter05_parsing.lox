@@ -1,0 +1,39 @@
+// Chapter 5: Parsing Tests
+
+// Expressions
+var a = 1 + 2 * 3;        // Should parse as 1 + (2 * 3)
+var b = (1 + 2) * 3;      // Parentheses should affect precedence
+var c = !true == !false;  // Unary and binary operators
+var d = (5 > 3) == true;  // Comparison and equality
+
+// Print statements
+print "Parsing test";
+print 42;
+print true;
+print nil;
+
+// Blocks and scoping
+{
+    var inner = "inner";
+    print inner;  // Should print "inner"
+}
+// print inner;  // Should be a scope error (commented out to allow other tests to run)
+
+// Control flow
+if (true) {
+    print "If branch";
+} else {
+    print "Else branch";  // Should not print
+}
+
+var count = 0;
+while (count < 3) {
+    print count;
+    count = count + 1;
+}
+
+// Function calls
+fun add(a, b) {
+    return a + b;
+}
+print add(1, 2);  // Should print 3
